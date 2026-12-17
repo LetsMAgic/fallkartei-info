@@ -4,5 +4,9 @@
 main{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 3rem}
 h1{font-size:2rem;margin:0 0 .25rem}h2{font-size:1.2rem;margin:2rem 0 .5rem}
 p{margin:.5rem 0}.muted{color:var(--muted)}a{color:var(--accent)}
-nav,footer{max-width:42rem;margin:0 auto;padding:1rem 1.25rem;display:flex;gap:1.25rem;flex-wrap:wrap}
+nav,footer{max-width:42rem;margin:0 auto;padding:1rem 1.25rem;display:flex;gap:.4rem 1.25rem;flex-wrap:wrap}
+nav{padding-top:1.5rem;border-bottom:1px solid var(--line)}
+nav strong{flex-basis:100%;font-size:1.05rem;letter-spacing:.01em}
+nav a{text-decoration:none;color:var(--muted);padding:.15rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);border-bottom-color:var(--accent)}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
