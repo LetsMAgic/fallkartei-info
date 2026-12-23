@@ -2,23 +2,392 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support · Die Fallkartei</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Die Fallkartei – Folgen der drei Fragezeichen finden und bewerten</title>
+<meta name="description" content="Mit der kostenlosen iPhone-App Die Fallkartei findest du Die drei ???-Hörspiele anhand einer Szene wieder, bewertest Folgen und führst dein eigenes Hörarchiv.">
+<link rel="canonical" href="https://letsmagic.github.io/fallkartei-info/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#130b06">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Die Fallkartei">
+<meta property="og:title" content="Die Fallkartei – Folgen der drei Fragezeichen finden und bewerten">
+<meta property="og:description" content="Mit der kostenlosen iPhone-App Die Fallkartei findest du Die drei ???-Hörspiele anhand einer Szene wieder, bewertest Folgen und führst dein eigenes Hörarchiv.">
+<meta property="og:url" content="https://letsmagic.github.io/fallkartei-info/">
+<meta property="og:image" content="https://letsmagic.github.io/fallkartei-info/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Die Fallkartei – Hörarchiv für Die drei ??? auf dem iPhone, mit der Spurensuche in der App">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Die Fallkartei – Folgen der drei Fragezeichen finden und bewerten">
+<meta name="twitter:description" content="Mit der kostenlosen iPhone-App Die Fallkartei findest du Die drei ???-Hörspiele anhand einer Szene wieder, bewertest Folgen und führst dein eigenes Hörarchiv.">
+<meta name="twitter:image" content="https://letsmagic.github.io/fallkartei-info/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="Die Fallkartei – Hörarchiv für Die drei ??? auf dem iPhone, mit der Spurensuche in der App">
+<link rel="preload" href="assets/img/walnut.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://letsmagic.github.io/fallkartei-info/#website",
+   "url": "https://letsmagic.github.io/fallkartei-info/",
+   "name": "Die Fallkartei",
+   "inLanguage": "de"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://letsmagic.github.io/fallkartei-info/#webpage",
+   "url": "https://letsmagic.github.io/fallkartei-info/",
+   "name": "Die Fallkartei – Folgen der drei Fragezeichen finden und bewerten",
+   "description": "Mit der kostenlosen iPhone-App Die Fallkartei findest du Die drei ???-Hörspiele anhand einer Szene wieder, bewertest Folgen und führst dein eigenes Hörarchiv.",
+   "inLanguage": "de",
+   "isPartOf": {
+    "@id": "https://letsmagic.github.io/fallkartei-info/#website"
+   },
+   "about": {
+    "@id": "https://letsmagic.github.io/fallkartei-info/#app"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://letsmagic.github.io/fallkartei-info/assets/og-image.jpg",
+    "width": 1200,
+    "height": 630
+   }
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://letsmagic.github.io/fallkartei-info/#app",
+   "name": "Die Fallkartei",
+   "description": "Kostenlose, unabhängige und nicht kommerzielle iPhone-App für Hörer der Hörspielserie Die drei ???: Folgen anhand einer Szene wiederfinden, gehörte Folgen verwalten, bewerten und mit Notizen versehen, Playlists, Empfehlungen, Statistiken und Jahresrückblick. Die App stellt selbst keine Hörspiele bereit.",
+   "applicationCategory": "EntertainmentApplication",
+   "operatingSystem": "iOS 26 oder neuer",
+   "url": "https://letsmagic.github.io/fallkartei-info/",
+   "downloadUrl": "https://apps.apple.com/de/app/die-fallkartei/id6850407524",
+   "installUrl": "https://apps.apple.com/de/app/die-fallkartei/id6850407524",
+   "inLanguage": "de",
+   "isAccessibleForFree": true,
+   "image": "https://letsmagic.github.io/fallkartei-info/assets/icon-512.png",
+   "screenshot": [
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://letsmagic.github.io/fallkartei-info/assets/img/start-720.webp",
+     "caption": "Startseite mit Empfehlung und Zufallsakte"
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://letsmagic.github.io/fallkartei-info/assets/img/spurensuche-720.webp",
+     "caption": "Spurensuche mit möglichem Treffer"
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://letsmagic.github.io/fallkartei-info/assets/img/fallakte-720.webp",
+     "caption": "Folgenseite mit Hörstatus, Bewertung und Notiz"
+    },
+    {
+     "@type": "ImageObject",
+     "contentUrl": "https://letsmagic.github.io/fallkartei-info/assets/img/jahresakte-720.webp",
+     "caption": "Persönliche Jahresakte"
+    }
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "url": "https://apps.apple.com/de/app/die-fallkartei/id6850407524"
+   },
+   "featureList": [
+    "Spurensuche: Folgen anhand von Erinnerungen und Szenen finden",
+    "Hörverlauf, Bewertungen und persönliche Notizen",
+    "Favoriten, Vormerkungen und Hörwarteschlange",
+    "Eigene Playlists und Smart Playlists",
+    "Personalisierte Empfehlungen und Zufallsakte",
+    "Persönliche Statistiken, Jahresakte und Ermittlungsprofil",
+    "Informationen zu Figuren und Sprechern",
+    "Widgets, Siri und Kurzbefehle",
+    "Mitteilungen zu neuen Folgen",
+    "Lokale Datenspeicherung mit manuellem Backup-Export"
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
-<nav aria-label="Seiten"><strong>Die Fallkartei</strong><a href="index.html" aria-current="page">Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
-<main>
-<h1>Support</h1>
-<p class="muted">Die Fallkartei · Hörspielarchiv für iPhone</p>
-<h2>Kontakt</h2>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+<div class="wrap bar">
+<a class="brand" href="./" aria-label="Die Fallkartei – Startseite"><img src="assets/img/icon-144.webp" width="36" height="36" alt="" decoding="async"><span>Die Fallkartei</span></a>
+<nav class="site-nav" aria-label="Hauptnavigation"><ul>
+<li><a href="./#funktionen">Funktionen</a></li>
+<li><a href="./#faq">Häufige Fragen</a></li>
+<li><a href="./#support">Support</a></li>
+</ul></nav>
+<a class="btn btn--small" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524">Download</a>
+</div>
+</header>
+<main id="inhalt">
+
+<section class="hero" aria-labelledby="hero-title">
+<div class="wrap hero__grid">
+<div class="hero__text">
+<img class="hero__icon" src="assets/img/icon-216.webp" srcset="assets/img/icon-144.webp 144w, assets/img/icon-216.webp 216w" sizes="64px" width="64" height="64" alt="App-Icon der Fallkartei: ein Karteikasten mit blauer, roter und cremefarbener Akte" fetchpriority="high">
+<h1 id="hero-title"><span class="die">Die</span> Fallkartei</h1>
+<p class="hero__sub">Dein Hörarchiv für Die drei ???</p>
+<p class="hero__lede">Welche Folge war das noch mal? Beschreib eine Szene, die dir im Kopf geblieben ist. Die Spurensuche schlägt passende Fälle vor. In deiner Kartei hältst du fest, was du schon gehört hast und was du als Nächstes hören möchtest.</p>
+<div class="hero__cta">
+<a class="badge" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524"><img src="assets/app-store-badge-de.svg" width="120" height="40" alt="Die Fallkartei im App Store laden"></a>
+<ul class="facts"><li>Kostenlos fürs iPhone ab iOS 26</li><li>Ohne Werbung und ohne Anmeldung</li></ul>
+</div>
+<p class="hero__note">Android ist in Entwicklung, einen Termin gibt es noch nicht.</p>
+</div>
+<div class="hero__stage">
+<figure class="phone phone--peek"><span class="screen"><img src="assets/img/start-720.webp" srcset="assets/img/start-360.webp 360w, assets/img/start-540.webp 540w, assets/img/start-720.webp 720w" sizes="(min-width:900px) 350px, 66vw" width="720" height="1564" alt="Startseite der Fallkartei auf dem iPhone: Empfehlung „Das Geisterschiff“ (Folge 93) mit dem Hinweis „Gute Passung“, der Schaltfläche „Zufallsakte ziehen“ und dem Banner „Rewind 2026“" fetchpriority="high" decoding="async"></span></figure>
+<figure class="phone phone--peek hero__back" aria-hidden="true"><span class="screen"><img src="assets/img/profil-720.webp" srcset="assets/img/profil-360.webp 360w, assets/img/profil-540.webp 540w, assets/img/profil-720.webp 720w" sizes="300px" width="720" height="1564" alt="" loading="lazy" decoding="async"></span></figure>
+</div>
+</div>
+</section>
+
+<section class="section on-paper" aria-labelledby="kurz">
+<div class="wrap intro">
+<div>
+<p class="eyebrow">Kurz erklärt</p>
+<h2 id="kurz">Was ist Die Fallkartei?</h2>
+<p class="lede">Die Fallkartei ist eine kostenlose, unabhängige iPhone-App für alle, die die Hörspiele von „Die drei ???“ hören. Sie hilft dir, eine Folge anhand einer Szene wiederzufinden, gehörte Folgen zu verwalten, zu bewerten und mit Notizen zu versehen, Playlists zu bauen und zu entscheiden, was du als Nächstes hörst.</p>
+<p>Der Katalog umfasst die Hauptreihe, Specials, Neuvertonungen und weitere Sammlungen. Die App spielt selbst keine Hörspiele ab: Zum Anhören öffnet sie unterstützte Wiedergabeanbieter. Die Fallkartei ist ein privates, nicht-kommerzielles Fanprojekt und keine offizielle App.</p>
+</div>
+<div class="dossier">
+<dl>
+<div><dt>Plattform</dt><dd>iPhone, ab iOS 26</dd></div>
+<div><dt>Preis</dt><dd>Kostenlos</dd></div>
+<div><dt>Werbung</dt><dd>Keine</dd></div>
+<div><dt>In-App-Käufe</dt><dd>Keine</dd></div>
+<div><dt>Registrierung</dt><dd>Nicht erforderlich</dd></div>
+<div><dt>Android</dt><dd>In Entwicklung</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<div id="funktionen">
+
+<section class="section on-wood" id="spurensuche" aria-labelledby="spur-h">
+<div class="wrap feature">
+<div class="feature__intro">
+<p class="eyebrow">Spurensuche</p>
+<h2 id="spur-h">Welche Folge war das noch mal?</h2>
+<p class="lede">Du erinnerst dich nur daran, dass Peter unter Mordverdacht steht? Gib genau das in der Spurensuche ein. Unter den Vorschlägen findest du Folge 219, Die Teufelsklippe.</p>
+<p>Oder es ist nur ein Papagei hängen geblieben? Dann zeigt die App zum Beispiel Folge 1, Der Super-Papagei, als möglichen Treffer, so wie auf dem Screenshot.</p>
+</div>
+<div class="feature__media">
+<div>
+<figure class="phone "><span class="screen"><img src="assets/img/spurensuche-720.webp" srcset="assets/img/spurensuche-360.webp 360w, assets/img/spurensuche-540.webp 540w, assets/img/spurensuche-720.webp 720w" sizes="(min-width:900px) 340px, 68vw" width="720" height="1564" alt="Spurensuche in der Fallkartei: Die Erinnerung „Papagei“ führt zum möglichen Treffer Folge 1, Der Super-Papagei, mit passenden Hinweisen und einer Rückfrage von Blacky" loading="lazy" decoding="async"></span></figure>
+<p class="shot-caption">Spurensuche mit der Erinnerung „Papagei“ (Beispiel aus der App)</p>
+</div>
+</div>
+<div class="feature__detail">
+<ol class="steps">
+<li><strong>Erinnerung eingeben</strong>Ein Stichwort, eine Figur, ein Ort oder eine Szene genügt.</li>
+<li><strong>Weitere Erinnerungen hinzufügen</strong>Jede zusätzliche Erinnerung macht die Spur genauer.</li>
+<li><strong>Treffer prüfen</strong>Die App zeigt mögliche Folgen und die Hinweise, die dazu passen, etwa Stichwörter im Klappentext oder Stellen aus der Folgenbeschreibung.</li>
+<li><strong>Blacky fragt nach</strong>Wenn die Spur noch dünn ist, schlägt Blacky Themen wie „Abenteuer“ oder „Schatz“ vor.</li>
+</ol>
+<p class="fineprint">Die Spurensuche liefert mögliche Treffer, keine Garantien. Sie ist Teil der App; auf dieser Website gibt es keine Suche.</p>
+</div>
+</div>
+</section>
+
+<section class="section on-paper" id="hoerarchiv" aria-labelledby="arch-h">
+<div class="wrap feature feature--flip">
+<div class="feature__intro">
+<p class="eyebrow">Persönliches Hörarchiv</p>
+<h2 id="arch-h">Welche Folgen hast du schon gehört?</h2>
+<p class="lede">In der Fallkartei hat jede Folge ihre eigene Akte. Dort hältst du fest, was du mit ihr erlebt hast, und findest deine Lieblinge schnell wieder.</p>
+</div>
+<div class="feature__media">
+<div>
+<figure class="phone "><span class="screen"><img src="assets/img/fallakte-720.webp" srcset="assets/img/fallakte-360.webp 360w, assets/img/fallakte-540.webp 540w, assets/img/fallakte-720.webp 720w" sizes="(min-width:900px) 340px, 68vw" width="720" height="1564" alt="Folgenseite zur Toteninsel mit Hörstatus „2× gehört“, der Bewertung „Super“ und einer persönlichen Notiz" loading="lazy" decoding="async"></span></figure>
+<p class="shot-caption">Die Akte zu einer Folge: Hörstatus, Bewertung und Notiz (Beispieldaten)</p>
+</div>
+</div>
+<div class="feature__detail">
+<ul class="points">
+<li><h3>Als gehört markieren</h3><p>Ein Tipp genügt, und die Folge steht in deinem Hörverlauf, auf Wunsch mit Datum.</p></li>
+<li><h3>Wiederholungen festhalten</h3><p>Mit „Erneut gehört“ zählt die App mit, wie oft du eine Folge gehört hast.</p></li>
+<li><h3>Bewerten</h3><p>Vier Stufen statt Sterne:</p>
+<ul class="rates" aria-label="Bewertungsstufen"><li style="--c:#ff6b6b">Minus</li><li style="--c:#a9a9b4">Neutral</li><li style="--c:#34d58c">Plus</li><li style="--c:#ffbd3a">Super</li></ul></li>
+<li><h3>Notizen schreiben</h3><p>Ein Gedanke, ein Lieblingsmoment, ein Hinweis für dein späteres Ich: Notizen bleiben an der Folge.</p></li>
+<li><h3>Lieblingsfolgen wiederfinden</h3><p>Folgen vormerken oder anheften, dazu deine persönliche Top 3 im Profil.</p></li>
+</ul>
+<div class="callout">
+<h3>Schon viel gehört? Trag es nach.</h3>
+<p>Unter Profil findest du die Schnellerfassung. Über „Gehörte Folgen bewerten“ gehst du bereits gehörte Folgen in Runden mit bis zu zwölf Folgen durch und vergibst Bewertungen, ohne jede Folgenseite einzeln zu öffnen.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section on-wood" id="empfehlungen" aria-labelledby="emp-h">
+<div class="wrap feature">
+<div class="feature__intro">
+<p class="eyebrow">Empfehlungen &amp; Playlists</p>
+<h2 id="emp-h">Was hörst du heute Abend?</h2>
+<p class="lede">Die Fallkartei kennt dein Hörarchiv und schlägt dir vor, was dazu passt. Und wenn du selbst sortieren willst, baust du dir Playlists.</p>
+</div>
+<div class="feature__media feature__media--pair">
+<div>
+<div class="pair">
+<figure class="phone "><span class="screen"><img src="assets/img/start-720.webp" srcset="assets/img/start-360.webp 360w, assets/img/start-540.webp 540w, assets/img/start-720.webp 720w" sizes="(min-width:900px) 285px, 46vw" width="720" height="1564" alt="Startseite der Fallkartei auf dem iPhone: Empfehlung „Das Geisterschiff“ (Folge 93) mit dem Hinweis „Gute Passung“, der Schaltfläche „Zufallsakte ziehen“ und dem Banner „Rewind 2026“" loading="lazy" decoding="async"></span></figure>
+<figure class="phone "><span class="screen"><img src="assets/img/playlist-720.webp" srcset="assets/img/playlist-360.webp 360w, assets/img/playlist-540.webp 540w, assets/img/playlist-720.webp 720w" sizes="(min-width:900px) 285px, 46vw" width="720" height="1564" alt="Playlist „Gruselabend“ mit vier Folgen und 5 Std. 38 Min. Laufzeit sowie den Schaltflächen „Anhören“ und „Zufall“" loading="lazy" decoding="async"></span></figure>
+</div>
+<p class="shot-caption">Empfehlung mit Zufallsakte und Playlist „Gruselabend“ (Beispieldaten)</p>
+</div>
+</div>
+<div class="feature__detail">
+<ul class="scenes">
+<li><q>Mir fällt nichts ein.</q><p>Auf der Startseite wählt die App Folgen „für dich“ aus und zeigt, wie gut sie zu dir passen.</p></li>
+<li><q>Überrasch mich.</q><p>Mit der Zufallsakte ziehst du eine Folge, wie ein Zufallsgenerator mit Karteikasten.</p></li>
+<li><q>Das hör ich später.</q><p>Folgen vormerken und in die Hörwarteschlange legen, damit sie nicht verloren gehen.</p></li>
+<li><q>Draußen regnet es.</q><p>Eine eigene Playlist wie „Gruselabend, für Kerzenlicht und Regen“ mit Laufzeit und Hörfortschritt. Smart Playlists stellen sich dazu automatisch aus deinem Archiv zusammen.</p></li>
+</ul>
+<p class="fineprint">Zum Anhören öffnet die Fallkartei den Wiedergabeanbieter, im Screenshot Apple Music. Die App selbst spielt keine Hörspiele ab.</p>
+</div>
+</div>
+</section>
+
+<section class="section on-paper" id="jahresakte" aria-labelledby="jahr-h">
+<div class="wrap feature feature--flip">
+<div class="feature__intro">
+<p class="eyebrow">Jahresakte &amp; Statistik</p>
+<h2 id="jahr-h">Dein Hörjahr als Jahresakte</h2>
+<p class="lede">Die Jahresakte „Rewind“ blättert dein Hörjahr wie eine vertrauliche Ermittlungsakte durch. Blacky begleitet dich mit seinen Vermerken. Du siehst, was du gehört hast, und deine Fälle des Jahres. Auf Wunsch teilst du die Jahresakte als Bild.</p>
+</div>
+<div class="feature__media feature__media--pair">
+<div>
+<div class="pair">
+<figure class="phone "><span class="screen"><img src="assets/img/jahresakte-720.webp" srcset="assets/img/jahresakte-360.webp 360w, assets/img/jahresakte-540.webp 540w, assets/img/jahresakte-720.webp 720w" sizes="(min-width:900px) 285px, 46vw" width="720" height="1564" alt="Titelseite der Jahresakte „Rewind 2026“ mit „Blackys Vermerk“" loading="lazy" decoding="async"></span></figure>
+<figure class="phone "><span class="screen"><img src="assets/img/statistik-720.webp" srcset="assets/img/statistik-360.webp 360w, assets/img/statistik-540.webp 540w, assets/img/statistik-720.webp 720w" sizes="(min-width:900px) 285px, 46vw" width="720" height="1564" alt="Statistiken mit Hörzeit 46 Std. 17 Min., Hörvorgängen, Bewertungsverteilung und dem Eintrag „Deine Detektividentität“" loading="lazy" decoding="async"></span></figure>
+</div>
+<p class="shot-caption">Jahresakte und Statistiken (Beispieldaten)</p>
+</div>
+</div>
+<div class="feature__detail">
+<p>Dazu gibt es persönliche Hörstatistiken, die du jederzeit unter Profil öffnest:</p>
+<ul class="stats">
+<li class="stat"><b>Hörzeit</b><span>Wie lange du schon unterwegs bist</span></li>
+<li class="stat"><b>Mehrfach gehört</b><span>Deine Wiederholungstäter</span></li>
+<li class="stat"><b>Bewertungen</b><span>Verteilung von Minus bis Super</span></li>
+<li class="stat"><b>Sammlungsfortschritt</b><span>Wie viele Fälle du schon kennst</span></li>
+</ul>
+<p>Das Ermittlungsprofil unter dem Titel „Deine Detektividentität“ setzt dein Hörverhalten in Beziehung zu Justus, Peter und Bob. Alle Zahlen kommen aus deinem eigenen Hörarchiv.</p>
+</div>
+</div>
+</section>
+
+<section class="section on-wood" id="mehr" aria-labelledby="mehr-h">
+<div class="wrap">
+<div class="section-head">
+<p class="eyebrow">Weitere Funktionen</p>
+<h2 id="mehr-h">Und sonst noch in der Kartei</h2>
+</div>
+<ol class="register">
+<li><h3>Blacky</h3><p>Blacky begleitet dich durch die App: Er fragt in der Spurensuche nach, kommentiert deine Jahresakte und gibt in „Blackys Erkenntnisse“ Hinweise, etwa auf Favoriten, die du lange nicht gehört hast.</p></li>
+<li><h3>Figuren und Sprecher</h3><p>Zu den Folgen findest du Informationen zu Figuren und Sprechern sowie ähnliche Folgen.</p></li>
+<li><h3>Widgets und Spotlight</h3><p>Mit Widgets behältst du die nächste Neuerscheinung und deine Sammlung auf dem Home-Bildschirm im Blick. Über die iPhone-Suche findest du Folgen auch von außerhalb der App.</p></li>
+<li><h3>Siri und Kurzbefehle</h3><p>Die Fallkartei unterstützt Siri und die Kurzbefehle-App.</p></li>
+<li><h3>Neue Folgen</h3><p>Auf Wunsch informieren dich Mitteilungen über neue Folgen.</p></li>
+<li><h3>Backup und Datenübernahme</h3><p>Deine Daten bleiben lokal auf dem Gerät. Du sicherst sie per manuellem Export und übernimmst Daten aus der bisherigen Web-App.</p></li>
+</ol>
+</div>
+</section>
+
+</div>
+
+<section class="section on-paper-2" id="faq" aria-labelledby="faq-h">
+<div class="wrap faq-wrap">
+<div class="section-head">
+<p class="eyebrow">Häufige Fragen</p>
+<h2 id="faq-h">Fragen und Antworten</h2>
+<p class="faq-intro">Kurz und ehrlich. Wenn deine Frage fehlt, findest du unten den Support.</p>
+</div>
+<div class="faq">
+<details><summary><h3>Was ist Die Fallkartei?</h3></summary><div class="answer"><p>Die Fallkartei ist eine kostenlose, unabhängige iPhone-App für Hörerinnen und Hörer der Hörspielserie „Die drei ???“. Du findest Folgen anhand einer Szene wieder, verwaltest und bewertest gehörte Folgen, baust Playlists und entscheidest, was du als Nächstes hörst. Die App ist ein privates, nicht-kommerzielles Fanprojekt.</p></div></details>
+<details><summary><h3>Ist Die Fallkartei kostenlos?</h3></summary><div class="answer"><p>Ja. Die Fallkartei ist dauerhaft kostenlos.</p></div></details>
+<details><summary><h3>Gibt es Werbung oder In-App-Käufe?</h3></summary><div class="answer"><p>Nein. Die App enthält weder Werbung noch In-App-Käufe. Laut Datenschutzerklärung gibt es auch keine Analyse und kein Tracking.</p></div></details>
+<details><summary><h3>Muss ich mich registrieren?</h3></summary><div class="answer"><p>Nein. Die Fallkartei braucht kein Konto und keine Anmeldung. Du lädst die App und legst los.</p></div></details>
+<details><summary><h3>Wie finde ich eine Folge anhand einer Erinnerung?</h3></summary><div class="answer"><p>Öffne in der App die Spurensuche und gib ein, woran du dich erinnerst, zum Beispiel ein Stichwort wie „Papagei“ oder eine Szene. Weitere Erinnerungen machen die Spur genauer. Die App zeigt mögliche Treffer samt den Hinweisen, die dazu passen. Ob eine Folge wirklich die gesuchte ist, entscheidest du.</p></div></details>
+<details><summary><h3>Wie kann ich meine gehörten Folgen verwalten?</h3></summary><div class="answer"><p>Auf der Seite jeder Folge markierst du den Hörstatus, hältst Wiederholungen mit „Erneut gehört“ fest, vergibst eine Bewertung (Minus, Neutral, Plus oder Super) und schreibst eine persönliche Notiz. Bereits gehörte Folgen trägst du unter Profil über die Schnellerfassung nach. Mit „Gehörte Folgen bewerten“ gehst du sie in Runden mit bis zu zwölf Folgen durch.</p></div></details>
+<details><summary><h3>Kann ich eigene Playlists erstellen?</h3></summary><div class="answer"><p>Ja. Du kannst eigene Playlists mit Namen und Beschreibung anlegen. Außerdem gibt es Smart Playlists, eine Hörwarteschlange und Vormerkungen für Folgen, die du später hören möchtest.</p></div></details>
+<details><summary><h3>Kann ich die Hörspiele direkt in der App hören?</h3></summary><div class="answer"><p>Nein. Die Fallkartei stellt selbst keine Hörspiele zum Streamen bereit. Zum Anhören öffnet die App unterstützte externe Wiedergabeanbieter, zum Beispiel Apple Music. Die Hörspiele selbst hörst du dort.</p></div></details>
+<details><summary><h3>Wo werden meine persönlichen Daten gespeichert?</h3></summary><div class="answer"><p>Hörstatus, Bewertungen, Notizen, Vormerkungen, Playlists, Profilname und Einstellungen werden nur lokal auf deinem Gerät gespeichert. Der Anbieter der App erhält sie nicht. Für Katalog, Suchinformationen, Community-Bewertungen und Online-Cover ruft die App öffentliche Quellen im Internet ab. Welche Informationen dabei anfallen, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p></div></details>
+<details><summary><h3>Wie kann ich meine Daten sichern?</h3></summary><div class="answer"><p>Die App bietet einen manuellen Backup-Export. Die Sicherungsdatei erstellst und teilst du selbst. Eine automatische Übertragung oder iCloud-Synchronisierung durch die App gibt es nicht. Wenn du iPhone-Backups von Apple nutzt, können die App-Daten darin enthalten sein.</p></div></details>
+<details><summary><h3>Wie übernehme ich meine Daten aus der Web-App?</h3></summary><div class="answer"><p>Die iPhone-App kann Daten aus der bisherigen Web-App übernehmen. Die Web-App findest du weiterhin unter <a href="https://letsmagic.github.io/fallkartei/">letsmagic.github.io/fallkartei</a>. Die Übernahme startest du in der iPhone-App. Wenn dabei etwas unklar ist, schreib mir über die <a href="./#support">Support-Adresse</a>.</p></div></details>
+<details><summary><h3>Gibt es Die Fallkartei für Android?</h3></summary><div class="answer"><p>Eine native Android-Version ist in Entwicklung. Einen Veröffentlichungstermin gibt es noch nicht.</p></div></details>
+<details><summary><h3>Ist Die Fallkartei eine offizielle App von EUROPA oder KOSMOS?</h3></summary><div class="answer"><p>Nein. Die Fallkartei ist ein privates, nicht-kommerzielles Fanprojekt und steht in keinem Zusammenhang mit EUROPA, der Franckh-Kosmos Verlags-GmbH &amp; Co. KG oder der Sony Music Entertainment Germany GmbH. Namen, Titel und Zeichen der Serie „Die drei ???“ gehören den jeweiligen Rechteinhabern.</p></div></details>
+</div>
+</div>
+</section>
+
+<section class="section on-wood download" id="download" aria-labelledby="dl-h">
+<div class="wrap">
+<figure class="download__art"><img src="assets/img/titelmotiv-900.webp" srcset="assets/img/titelmotiv-450.webp 450w, assets/img/titelmotiv-900.webp 900w" sizes="(min-width:900px) 900px, 100vw" width="900" height="385" alt="Titelmotiv der Fallkartei: Kassette, Aktenmappe und Lupe auf dunklem Holz" loading="lazy" decoding="async"></figure>
+<h2 id="dl-h">Deine Kartei wartet.</h2>
+<p>Kostenlos fürs iPhone ab iOS 26, ohne Werbung und ohne Anmeldung.</p>
+<a class="badge" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524"><img src="assets/app-store-badge-de.svg" width="120" height="40" alt="Die Fallkartei im App Store laden" loading="lazy"></a>
+</div>
+</section>
+
+<section class="section on-wood on-wood--deep" id="support" aria-labelledby="sup-h">
+<div class="wrap support">
+<div>
+<p class="eyebrow">Hilfe &amp; Kontakt</p>
+<h2 id="sup-h">Support</h2>
+<p class="support-sub">Die Fallkartei · Hörspielarchiv für iPhone</p>
+<p class="support-links"><a class="btn btn--brass" href="mailto:fallkartei@gmail.com">E-Mail an den Support</a></p>
+<p class="support-links support-links--text"><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></p>
+</div>
+<div class="support-cols">
+<div class="support-block">
+<h3>Kontakt</h3>
 <p>Fragen, Fehler oder Ideen? Schreib mir eine E-Mail an <a href="mailto:fallkartei@gmail.com">fallkartei@gmail.com</a>. Am besten in der App unter Einstellungen → Support, dann stehen Version und Build schon in der Nachricht.</p>
 <p>Die App fügt deiner Nachricht nur App-Version, Build und iOS-Version hinzu. Keine Hördaten, Notizen oder Namen.</p>
-<h2>Über die App</h2>
+</div>
+<div class="support-block">
+<h3>Über die App</h3>
 <p>Die Fallkartei speichert Hörstatus, Bewertungen, Notizen und Playlists nur auf deinem Gerät. Sie ist dauerhaft kostenlos, ohne Werbung und ohne Käufe.</p>
-<h2>Einordnung</h2>
+</div>
+<div class="support-block">
+<h3>Einordnung</h3>
 <p>Die Fallkartei ist ein privates, nicht-kommerzielles Fanprojekt und steht in keinem Zusammenhang mit der Franckh-Kosmos Verlags-GmbH &amp; Co. KG oder der Sony Music Entertainment Germany GmbH. Namen, Titel und Zeichen der Serie „Die drei ???“ gehören den jeweiligen Rechteinhabern.</p>
+</div>
+</div>
+</div>
+</section>
+
 </main>
-<footer><span>Privates, nicht-kommerzielles Fanprojekt.</span></footer>
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-top">
+<nav class="foot-nav" aria-label="Fußzeile"><ul>
+<li><a href="./">Startseite</a></li>
+<li><a href="./#funktionen">Funktionen</a></li>
+<li><a href="./#faq">Häufige Fragen</a></li>
+<li><a href="./#support">Support</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+<li><a href="impressum.html">Impressum</a></li>
+</ul></nav>
+<a class="badge" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524"><img src="assets/app-store-badge-de.svg" width="120" height="40" alt="Die Fallkartei im App Store laden" loading="lazy"></a>
+</div>
+<div>
+<p>Privates, nicht-kommerzielles Fanprojekt. Die Fallkartei steht in keinem Zusammenhang mit der Franckh-Kosmos Verlags-GmbH &amp; Co. KG oder der Sony Music Entertainment Germany GmbH. Namen, Titel und Zeichen der Serie „Die drei ???“ gehören den jeweiligen Rechteinhabern.</p>
+<p>Apple, das Apple Logo, iPhone und App Store sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
+</div>
+</div>
+</footer>
 </body>
 </html>
