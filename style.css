@@ -247,6 +247,60 @@ h2+.lead{margin-top:1.1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.badge{transition:none}}
 @media print{.site-header,.hero__device{display:none}body{background:#fff}}
+
+/* Neuigkeiten – die Register im Archiv folgen der Lesereihenfolge. */
+.news-link{display:inline-flex;align-items:center;gap:.55rem;min-height:44px;margin-top:.7rem;font-size:1rem;font-weight:650;overflow-wrap:anywhere}
+.news-link span{flex:none}
+.news-wrap{max-width:51rem;padding-block:clamp(2rem,6vw,5rem)}
+.news-heading{max-width:38rem}
+.news-wrap h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.04;letter-spacing:-.025em;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+.news-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);margin-bottom:2.35rem}
+.news-head .news-heading{padding-bottom:1.6rem;min-width:0}
+.news-head img{width:clamp(5rem,15vw,9rem);flex:none}
+.news-path{display:inline-block;min-height:44px;font-size:.95rem;font-weight:600;margin-bottom:1.1rem}
+.news-list{display:grid;gap:2.4rem}
+.news-file{position:relative;min-width:0}
+.news-tab{display:inline-block;margin:0;padding:.48rem 1rem .42rem;font:650 .83rem/1.35 var(--sans);color:var(--head);background:var(--bg);border-radius:.7rem .7rem 0 0;letter-spacing:.025em;max-width:100%}
+.news-sheet{padding:clamp(1.1rem,4vw,2rem);background:#fffaf0;border:1px solid var(--line);border-radius:0 .9rem .9rem .9rem;box-shadow:0 .25rem 0 #e6d9bf,0 .6rem 1rem -1rem #5b4636}
+.news-meta{font-size:.92rem;color:var(--muted);margin:0 0 .7rem}
+.news-file h2,.feed-box h2,.news-article h2{font-size:clamp(1.45rem,4vw,2.1rem);line-height:1.15;overflow-wrap:anywhere}
+.news-file h2 a{color:inherit;text-decoration:none}
+.news-file h2 a:hover{text-decoration:underline}
+.news-sheet .story-intro{margin:.75rem 0 0;max-width:59ch}
+.feed-box{margin-top:3rem;padding-top:1.65rem;border-top:1px solid var(--line)}
+.feed-box p{margin:.55rem 0 0}
+.feed-box a{overflow-wrap:anywhere}
+.news-article{max-width:43rem}
+.news-article .lead{margin-block:1.35rem 1.8rem;font-family:var(--serif);font-size:clamp(1.25rem,3vw,1.55rem);line-height:1.45}
+.news-article h2{margin-block:1.8rem .75rem}
+.news-article p:last-of-type{margin-bottom:0}
+.news-article .news-meta{margin-top:.95rem}
+.news-article .news-link{padding-block:.55rem}
+.news-file,.news-article,.feed-box{overflow-wrap:anywhere}
+@media(max-width:35rem){
+  .news-head{display:block;position:relative}
+  .news-head .news-heading{padding-bottom:1rem}
+  .news-head img{display:block;margin-left:auto;width:4.7rem}
+}
+
+/* Die neuesten Meldungen sind Teil der Startseite. */
+.news-home .news-head{display:flex;align-items:flex-end;gap:.5rem;margin-bottom:1.75rem}
+.news-home .news-head img{display:block;width:clamp(4.5rem,15vw,8rem);flex-shrink:1;min-width:0}
+.news-home .news-heading{padding-bottom:1.15rem}
+.news-home .news-list{gap:1.65rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))}
+.news-home article,.news-home .news-sheet{display:flex;flex-direction:column;align-items:flex-start}
+.news-home article{height:100%}
+.news-home .news-sheet{width:100%;flex:1}
+.news-home h3{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.14;margin-bottom:.75rem}
+.news-home .news-sheet p:not(.news-meta){margin-bottom:.75rem}
+.news-home .news-link{margin-top:auto}
+.news-actions,.news-follow{display:flex;align-items:center;gap:.75rem 1.4rem;flex-wrap:wrap}
+.news-actions{margin-top:1.7rem;justify-content:space-between}
+.channel-btn{background:var(--ink);color:var(--head);gap:.65rem;box-shadow:none;text-align:center;max-width:100%}
+.channel-btn:hover{background:#45301e}
+.feed-box .channel-btn{margin:.5rem 0 1rem}
+.feed-box .news-link{margin-top:0;max-width:100%}
+@media(min-width:760px){.site-header--sticky:has(.menu[open]){position:relative}}
 /* Zwei Kostproben auf der Startseite */
 
 .site-header .nav-d a[aria-current=page]{color:var(--accent);border-bottom-color:var(--accent)}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Die Fallkartei – Neuigkeiten aus der Zentrale</title>
+<link>https://fallkartei.de/neuigkeiten/</link>
+<atom:link href="https://fallkartei.de/neuigkeiten/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Neue Versionen, Ankündigungen und Einblicke in die Entwicklung der Fallkartei.</description>
+<language>de-DE</language>
+<item>
+<title>Viele Folgen gehört? Bewerte sie mit einem Swipe.</title>
+<link>https://fallkartei.de/neuigkeiten/ios-1-0-1/</link>
+<guid isPermaLink="true">https://fallkartei.de/neuigkeiten/ios-1-0-1/</guid>
+<category>iOS · Version 1.0.1</category>
+<description>Wische über das Cover oder tippe auf ein Symbol. So bewertest du bis zu zwölf Folgen pro Runde. Deine bisherigen Hörtermine bleiben erhalten.</description>
+</item>
+<item>
+<title>Die Fallkartei kommt auf Android</title>
+<link>https://fallkartei.de/neuigkeiten/android/</link>
+<guid isPermaLink="true">https://fallkartei.de/neuigkeiten/android/</guid>
+<category>In Entwicklung</category>
+<description>In unseren internen Android-Tests funktionieren schon Bewertungen und Playlists. Auch den Umzug vom iPhone haben wir ausprobiert.</description>
+</item>
+<item>
+<title>Die erste Fallkartei fürs iPhone ist da</title>
+<link>https://fallkartei.de/neuigkeiten/ios-1-0-0/</link>
+<guid isPermaLink="true">https://fallkartei.de/neuigkeiten/ios-1-0-0/</guid>
+<category>iOS · Version 1.0.0</category>
+<description>Wie hieß noch mal die Folge mit dem Papagei? Wenn dir eine Szene einfällt, aber der Titel fehlt, kannst du jetzt auf dem iPhone die Spur aufnehmen.</description>
+</item>
+</channel>
+</rss>
