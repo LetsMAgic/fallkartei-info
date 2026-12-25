@@ -48,7 +48,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .btn--accent{background:var(--accent)}
 /* Desktop-Navigation nur, wenn die Kopfzeile sie wirklich fasst. Container-Query in rem: skaliert mit der Schriftgröße. */
 .bar{container:bar/inline-size}
-@container bar (min-width:45.5rem){
+@container bar (min-width:60rem){
   .bar-m{display:none}
   .bar>.nav-d{display:block;margin-left:auto}.bar>.nav-dl{display:inline-flex}
   .bar{gap:.4rem 1.2rem}
@@ -247,3 +247,25 @@ h2+.lead{margin-top:1.1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.badge{transition:none}}
 @media print{.site-header,.hero__device{display:none}body{background:#fff}}
+/* Zwei Kostproben auf der Startseite */
+
+.site-header .nav-d a[aria-current=page]{color:var(--accent);border-bottom-color:var(--accent)}
+.site-header .menu a[aria-current=page]{color:var(--accent);background:#493225}
+.menu ul{max-height:calc(100dvh - 7rem);overflow:auto}
+
+/* Auf kurzen iPhone-Displays Platz für Safaris untere Leiste lassen. */
+@media(max-width:30rem) and (max-height:46rem){
+  :is(#spurensuche,#empfehlungen).section{padding-block-start:1.35rem}
+  :is(#spurensuche,#empfehlungen) .split__text>p{margin-bottom:.65rem;line-height:1.43}
+  :is(#spurensuche,#empfehlungen) h2+.lead{margin-top:.7rem}
+  #empfehlungen .fine:last-of-type{margin-bottom:0}
+  #spurensuche .note{gap:.65rem;margin-top:.85rem;padding-top:.7rem}
+  #spurensuche .note img{width:3.1rem}
+  #spurensuche .note p{line-height:1.45}
+  #karte-zufallsakte .demo-toolbar h3{flex:1 1 9rem}
+  #karte-zufallsakte .draw-file{row-gap:.7rem;padding-block:.8rem}
+  #karte-zufallsakte .tape{width:43%;margin:.3rem auto}
+  #karte-zufallsakte .serial{margin-bottom:.35rem}
+  #karte-zufallsakte #duration{margin-top:.35rem}
+  #karte-zufallsakte .choose{margin-top:0;padding-top:.7rem}
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Die drei Fragezeichen – Folge nach Szene suchen | Die Fallkartei</title>
+<meta name="description" content="Welche Folge der drei Fragezeichen war das? Gib eine Szene, einen Ort oder eine Figur ein. Die Spurensuche findet passende Hörspiele und Blacky fragt nach.">
+<link rel="canonical" href="https://fallkartei.de/spurensuche.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6850407524">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#1c0f08">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Die Fallkartei">
+<meta property="og:title" content="Die drei Fragezeichen – Folge nach Szene suchen | Die Fallkartei">
+<meta property="og:description" content="Welche Folge der drei Fragezeichen war das? Gib eine Szene, einen Ort oder eine Figur ein. Die Spurensuche findet passende Hörspiele und Blacky fragt nach.">
+<meta property="og:url" content="https://fallkartei.de/spurensuche.html">
+<meta property="og:image" content="https://fallkartei.de/assets/og-fallkartei-w2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Die Fallkartei – Dein Hörarchiv für Die drei ???: Spurensuche in der iPhone-App, Blacky und App-Icon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Die drei Fragezeichen – Folge nach Szene suchen | Die Fallkartei">
+<meta name="twitter:description" content="Welche Folge der drei Fragezeichen war das? Gib eine Szene, einen Ort oder eine Figur ein. Die Spurensuche findet passende Hörspiele und Blacky fragt nach.">
+<meta name="twitter:image" content="https://fallkartei.de/assets/og-fallkartei-w2.jpg">
+<meta name="twitter:image:alt" content="Die Fallkartei – Dein Hörarchiv für Die drei ???: Spurensuche in der iPhone-App, Blacky und App-Icon">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/mitmachen/mitmachen.css">
+<script defer src="assets/mitmachen/katalog.js"></script>
+<script defer src="assets/mitmachen/suche.js"></script>
+<script defer src="assets/mitmachen/spur.js"></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header site-header--sticky">
+<div class="wrap bar">
+<a class="brand" href="./" aria-label="Die Fallkartei – Startseite"><img src="assets/img/icon-144.webp" width="36" height="36" alt="" decoding="async"><span>Die Fallkartei</span></a>
+<div class="bar-m">
+<a href="./#support">Support</a>
+<details class="menu"><summary>Menü</summary>
+<ul>
+<li><a href="./#spurensuche">Spurensuche</a></li>
+<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="./#jahresakte">Jahresakte</a></li>
+<li><a href="./#faq">FAQ</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+<li><a href="impressum.html">Impressum</a></li>
+</ul></details>
+</div>
+<nav class="nav-d" aria-label="Hauptnavigation"><ul>
+<li><a href="./#spurensuche">Spurensuche</a></li>
+<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="./#jahresakte">Jahresakte</a></li>
+<li><a href="./#faq">FAQ</a></li>
+<li><a href="./#support">Support</a></li>
+</ul></nav>
+<a class="btn nav-dl" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524">Download</a>
+</div>
+</header>
+<main id="inhalt">
+<section class="desk" aria-labelledby="title">
+<div class="wrap">
+<header>
+<p class="kicker">Die drei ??? · Spurensuche</p>
+<h1 id="title">Welche Folge war das?</h1>
+<p>Eine Szene, ein Geräusch, ein Name. Schreib auf, was dir im Kopf geblieben ist. Wenn mehrere Folgen passen, fragt Blacky nach.</p>
+<img src="assets/blacky.svg" width="360" height="340" alt="">
+</header>
+<div id="search-card" class="board file">
+<p id="unavailable">Für die Suche braucht dein Browser JavaScript und den lokalen Katalog. Du kannst die Spurensuche auch in der iPhone-App nutzen.</p>
+<div id="search-ui" hidden>
+<div class="actions">
+<div id="clues" class="pills" hidden></div>
+<button type="button" class="reset" id="clear" hidden>Neue Suche</button>
+</div>
+<form class="guess" id="search-form" role="search" autocomplete="off">
+<label for="memory"><span id="prompt">Woran erinnerst du dich?</span>
+<input id="memory" type="text" maxlength="240" enterkeyhint="search" spellcheck="false" required></label>
+<button id="submit" class="continue" type="submit">Folge finden</button>
+</form>
+<div id="examples" class="pills">
+<span>Zum Ausprobieren</span>
+<button type="button">Schrottplatz Schrei</button>
+<button type="button">Rocky Mountains Phantom</button>
+<button type="button">Morsezeichen Rauch</button>
+</div>
+<p id="status" role="status" aria-atomic="true"></p>
+<section id="suggestions" tabindex="-1" aria-labelledby="matches-title" hidden>
+<h2 class="serial" id="matches-title">Mögliche Folgen</h2>
+<ol id="matches"></ol>
+</section>
+<section id="follow" aria-labelledby="question" hidden>
+<p class="serial">Blacky fragt nach</p>
+<h2 tabindex="-1" id="question"></h2>
+<div id="choices" class="pills"></div>
+</section>
+</div>
+</div>
+<a class="secondary" href="zufallsfolge.html">Lieber überraschen lassen? Zur Zufallsakte <span aria-hidden="true">→</span></a>
+</div>
+</section>
+<section class="on-paper" aria-labelledby="app-title">
+<div class="wrap try-app">
+<div>
+<h2 id="app-title">Wiedergefunden? Merk dir den Fall.</h2>
+<p>In der kostenlosen iPhone-App kannst du Folgen vormerken, bewerten und festhalten, was du schon gehört hast. Dort kann Blacky auch deinen Hörverlauf und zusätzliche Hinweise zur Handlung berücksichtigen.</p>
+<a class="badge" href="https://apps.apple.com/de/app/die-fallkartei/id6850407524"><img src="assets/app-store-badge-de.svg" width="120" height="40" alt="Die Fallkartei im App Store laden"></a>
+</div>
+<figure><img src="assets/mitmachen/store-qr.png" width="144" height="144" loading="lazy" alt="QR-Code zur Fallkartei im App Store"><figcaption>Mit dem iPhone scannen</figcaption></figure>
+</div>
+<p class="wrap credits">Deine Hinweise bleiben im Browser. Die Websuche nutzt einen festen Katalog und kann andere Treffer zeigen als die App. Metadaten von <a href="https://dreimetadaten.de/">Dreimetadaten</a> wurden für die Suche ausgewählt und in Stichwörter und Filter umgewandelt. Die Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a> gilt für die Metadaten, ausgenommen Cover und Beschreibungstexte.</p>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<nav class="foot-nav" aria-label="Fußzeile"><ul>
+<li><a href="./">Startseite</a></li>
+<li><a href="zufallsfolge.html">Zufallsakte</a></li>
+<li><a href="./#support">Support</a></li>
+<li><a href="datenschutz.html">Datenschutz</a></li>
+<li><a href="impressum.html">Impressum</a></li>
+</ul></nav>
+<p class="foot-fine">Unabhängiges, privates und nicht-kommerzielles Fanprojekt. Die Fallkartei steht in keinem Zusammenhang mit der Franckh-Kosmos Verlags-GmbH &amp; Co. KG oder der Sony Music Entertainment Germany GmbH. Namen, Titel und Zeichen der Serie „Die drei ???“ gehören den jeweiligen Rechteinhabern.</p>
+<p class="foot-fine">Apple, das Apple Logo, iPhone und App Store sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern.</p>
+</div>
+</footer>
+</body>
+</html>
