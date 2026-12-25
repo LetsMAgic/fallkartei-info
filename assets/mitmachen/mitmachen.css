@@ -1,18 +1,44 @@
 /* Arbeitsfläche und Karteikarten */
-.desk{background:radial-gradient(ellipse at 75% 15%,#513223,transparent 58%),linear-gradient(140deg,#20120c,#110b08);color:var(--head);padding:clamp(2rem,6vw,5rem) 0}
-.desk [hidden]{display:none}
+/* Direkte Einstiege aus der Suche. Blacky sitzt auf der Kartenkante. */
+.desk{padding-block:clamp(2rem,3vw,3rem) clamp(2rem,5vw,4rem)}
 .desk .wrap{max-width:57rem}
-.desk header{position:relative;padding-right:clamp(6.6rem,17vw,12rem)}
-.desk header img{position:absolute;width:clamp(6rem,16vw,11rem);bottom:-.5rem;right:0;transform:rotate(5deg)}
-.desk .kicker{color:var(--accent)}
-.desk h1{font-size:clamp(2rem,5.6vw,4.2rem);line-height:1.04;letter-spacing:-.03em}
-.desk header p:last-of-type{max-width:38rem;color:var(--text-d);margin:1rem 0 0}
-.board{margin-top:2rem}
+.desk header{position:relative;padding:0 clamp(8rem,17vw,12rem) 1.6rem 0}
+.desk header img{position:absolute;width:clamp(7rem,16vw,11rem);bottom:0;right:1rem;transform:translateY(9.5%);pointer-events:none}
+.desk h1{font-size:clamp(2rem,5.6vw,3.6rem);line-height:1.07;letter-spacing:-.025em}
+.desk header p:last-of-type{max-width:39rem;color:var(--muted);margin:1rem 0}
+.discover{background:var(--ink);color:var(--head);gap:.65rem;box-shadow:none}
+.discover:hover{background:#45301e}
+.tool-panel{display:flex;flex-direction:column}
+.tool-panel>.demo-toolbar{min-height:3.85rem}
+.tool-panel>.secondary{align-self:start;margin:0 clamp(1rem,3vw,2rem) .6rem;padding:.65rem 0;font-weight:600;font-size:.95rem}
+@media(max-width:40rem){
+ .desk{padding-top:1.4rem}
+ .desk header{padding:0 0 1.25rem}
+ .desk header img{width:clamp(3.6rem,18vw,5rem);right:0}
+ .desk header p:last-of-type{font-size:1rem;line-height:1.48}
+ .desk .discover{max-width:calc(100% - 5rem);padding-inline:1rem}
+ .tool-panel>.demo-toolbar{min-height:3rem}
+}
+@media(max-width:22rem){
+ .desk header img{display:none}
+ .desk .discover{max-width:100%}
+}
+@media(max-width:30rem) and (max-height:46rem){
+ .desk{padding-top:1rem}
+ .desk .kicker{margin-bottom:.55rem}
+ .desk header p:last-of-type{margin:.65rem 0}
+ .desk header{padding-bottom:.9rem}
+ .desk .tool-panel>.demo-toolbar{min-height:2.7rem}
+ .desk #karte-zufallsakte .draw-file{display:grid;align-items:center;grid-template-columns:30% minmax(0,1fr);column-gap:5%;row-gap:.6rem}
+ .desk #karte-zufallsakte .tape{width:100%;margin:auto}
+ .desk .draw-file h2{font-size:1.28rem;overflow-wrap:anywhere}
+ .desk .draw-file .serial,.desk .draw-file #duration{font-size:.83rem}
+}
 .file button,.file input,.file select{font:inherit;min-height:48px;max-width:100%;border-radius:.7rem;border:1px solid #9a8064;padding:.6rem 1rem;color:var(--ink);background:#fffaf0}
 .file button,.file select,.file summary{cursor:pointer}
 .file button{font-weight:650;font-size:1rem;background:#3a261c;color:#fff4db;border-color:transparent}
 .file button:hover{background:#654225}
-.file{position:relative;background:var(--paper);color:var(--ink);border-radius:1rem;box-shadow:0 6px 0 -2px #c9ab7d,0 11px 0 -5px #8f6e45,0 20px 46px #0e08078c;padding:clamp(1.15rem,4vw,2.7rem)}
+.file{position:relative;color:var(--ink);padding:clamp(1rem,3vw,2rem)}
 .file :focus-visible{outline-color:var(--blue)}
 .file h2{font-size:clamp(1.65rem,4.5vw,2.65rem);max-width:25em;line-height:1.15;letter-spacing:-.015em}
 .file .serial{font:700 .83rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.11em;color:#80532e;margin-bottom:.75rem}
@@ -27,15 +53,12 @@
 .draw-file{row-gap:1.1rem}
 .draw-file #duration{margin:.65rem 0 0;color:var(--muted)}
 .tape{width:100%;display:block;transform:rotate(-5deg);filter:drop-shadow(0 10px 6px #301c1433)}
-.secondary{display:inline-block;margin-top:1.8rem;padding:.45rem 0;color:var(--accent);font-weight:600}
 .try-app{display:flex;align-items:center;gap:clamp(2rem,7vw,5rem);max-width:57rem;padding-block:clamp(2.5rem,6vw,4.5rem)}
 .try-app h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
 .try-app figure{margin:0;text-align:center;flex:none;width:9rem;color:var(--muted);font-size:.85rem}
 .try-app figure img{display:block;margin-bottom:.5rem}
 .credits{max-width:57rem;margin-bottom:0;font-size:.88rem;color:var(--muted);padding-bottom:2rem}
 @media(max-width:40rem){
- .desk header{padding:0}
- .desk header img{display:none}
  .draw-file{display:flex;flex-direction:column;align-items:stretch}
  .tape{width:60%;max-width:13.5rem;margin:.5rem auto}
  .try-app figure{display:none}
@@ -80,18 +103,17 @@
  #examples span{width:100%}
 }
 
-/* Bedienbare Karte unter dem jeweiligen App-Beispiel. */
+/* Gemeinsame Karte für Startseite und Direkteinstieg. */
 .web-demo{display:inline-flex;align-items:center;justify-content:center;gap:.85rem;min-height:48px;max-width:100%;margin:.9rem 0 0;padding:.7rem 1.15rem;border:1px solid #315744;border-radius:.8rem;background:#315744;color:#fffaf0;font:650 1rem/1.35 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
 .web-demo:hover{background:#234030}
 .web-demo::after{content:"";width:.52rem;height:.52rem;flex:none;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-.1rem) rotate(45deg)}
 .web-demo[aria-expanded=true]{background:transparent;color:#234030}
 .web-demo[aria-expanded=true]::after{transform:translateY(.12rem) rotate(225deg)}
-.inline-demo,.inline-demo *{min-width:0}
-.inline-demo{grid-column:1/-1;width:100%;max-width:57rem;justify-self:center;scroll-margin-block:1.5rem;background:#fff9ec;border:1px solid #cfb995;border-radius:1.15rem;box-shadow:0 4px 0 -1px #d5bd98,0 12px 24px -16px #704f3480}
-.inline-demo[hidden],.inline-demo [hidden]{display:none}
-.inline-demo .file{margin:0;border-radius:0;background:transparent;box-shadow:none;padding:clamp(1rem,3vw,2rem)}
+:is(.inline-demo,.tool-panel),:is(.inline-demo,.tool-panel) *{min-width:0}
+:is(.inline-demo,.tool-panel){grid-column:1/-1;width:100%;max-width:57rem;justify-self:center;scroll-margin-block:1.5rem;background:#fff9ec;border:1px solid #cfb995;border-radius:1.15rem;box-shadow:0 4px 0 -1px #d5bd98,0 12px 24px -16px #704f3480}
+:is(.inline-demo,.tool-panel)[hidden],:is(.inline-demo,.tool-panel) [hidden]{display:none}
 .demo-toolbar{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.55rem clamp(1rem,3vw,2rem);background:#eee1c5;border-radius:1.1rem 1.1rem 0 0;border-bottom:1px solid #d5c09b}
-.demo-toolbar h3{font:700 .82rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#624420}
+.demo-toolbar :is(h2,h3){font:700 .82rem/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#624420}
 .demo-close{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;background:transparent;color:var(--ink);border:0;font:600 .94rem var(--sans);cursor:pointer;padding:0}
 .demo-close:hover{text-decoration:underline}
 .demo-close span{font-size:1.5rem;font-weight:400}

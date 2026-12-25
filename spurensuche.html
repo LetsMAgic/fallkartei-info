@@ -33,6 +33,7 @@
 <script defer src="assets/mitmachen/katalog.js"></script>
 <script defer src="assets/mitmachen/suche.js"></script>
 <script defer src="assets/mitmachen/spur.js"></script>
+<script defer src="assets/mitmachen/start.js"></script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -43,8 +44,8 @@
 <a href="./#support">Support</a>
 <details class="menu"><summary>Menü</summary>
 <ul>
-<li><a href="./#spurensuche">Spurensuche</a></li>
-<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="#karte-spurensuche" aria-current="page">Spurensuche</a></li>
+<li><a href="zufallsfolge.html">Zufallsakte</a></li>
 <li><a href="./#jahresakte">Jahresakte</a></li>
 <li><a href="./#neuigkeiten">Neuigkeiten</a></li>
 <li><a href="./#faq">FAQ</a></li>
@@ -53,8 +54,8 @@
 </ul></details>
 </div>
 <nav class="nav-d" aria-label="Hauptnavigation"><ul>
-<li><a href="./#spurensuche">Spurensuche</a></li>
-<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="#karte-spurensuche" aria-current="page">Spurensuche</a></li>
+<li><a href="zufallsfolge.html">Zufallsakte</a></li>
 <li><a href="./#jahresakte">Jahresakte</a></li>
 <li><a href="./#neuigkeiten">Neuigkeiten</a></li>
 <li><a href="./#faq">FAQ</a></li>
@@ -64,14 +65,17 @@
 </div>
 </header>
 <main id="inhalt">
-<section class="desk" aria-labelledby="title">
+<section class="on-paper desk" aria-labelledby="title">
 <div class="wrap">
 <header>
-<p class="kicker">Die drei ??? · Spurensuche</p>
-<h1 id="title">Welche Folge war das?</h1>
-<p>Eine Szene, ein Geräusch, ein Name. Schreib auf, was dir im Kopf geblieben ist. Wenn mehrere Folgen passen, fragt Blacky nach.</p>
+<p class="kicker">Die drei ???</p>
+<h1 id="title">Welche Folge war das noch mal?</h1>
+<p>Die Fallkartei ist ein kostenloser Hörspiel-Tracker fürs iPhone. Hier im Browser kannst du mit ein paar Stichwörtern eine Folge wiederfinden. Blacky fragt nach, wenn mehrere passen.</p>
+<a class="btn discover" href="./">Die Fallkartei entdecken <span aria-hidden="true">→</span></a>
 <img src="assets/blacky.svg" width="360" height="340" alt="">
 </header>
+<div class="tool-panel" id="karte-spurensuche" role="region" aria-labelledby="titel-spurensuche" tabindex="-1">
+<div class="demo-toolbar"><h2 id="titel-spurensuche">Spurensuche</h2></div>
 <div id="search-card" class="board file">
 <p id="unavailable">Für die Suche braucht dein Browser JavaScript und den lokalen Katalog. Du kannst die Spurensuche auch in der iPhone-App nutzen.</p>
 <div id="search-ui" hidden>
@@ -102,7 +106,8 @@
 </section>
 </div>
 </div>
-<a class="secondary" href="zufallsfolge.html">Lieber überraschen lassen? Zur Zufallsakte <span aria-hidden="true">→</span></a>
+<a class="secondary" href="zufallsfolge.html">Zur Zufallsakte <span aria-hidden="true">→</span></a>
+</div>
 </div>
 </section>
 <section class="on-paper" aria-labelledby="app-title">

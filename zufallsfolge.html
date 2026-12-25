@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="assets/mitmachen/mitmachen.css">
 <script defer src="assets/mitmachen/ziehen.js"></script>
+<script defer src="assets/mitmachen/start.js"></script>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -41,8 +42,8 @@
 <a href="./#support">Support</a>
 <details class="menu"><summary>Menü</summary>
 <ul>
-<li><a href="./#spurensuche">Spurensuche</a></li>
-<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="spurensuche.html">Spurensuche</a></li>
+<li><a href="#karte-zufallsakte" aria-current="page">Zufallsakte</a></li>
 <li><a href="./#jahresakte">Jahresakte</a></li>
 <li><a href="./#neuigkeiten">Neuigkeiten</a></li>
 <li><a href="./#faq">FAQ</a></li>
@@ -51,8 +52,8 @@
 </ul></details>
 </div>
 <nav class="nav-d" aria-label="Hauptnavigation"><ul>
-<li><a href="./#spurensuche">Spurensuche</a></li>
-<li><a href="./#empfehlungen">Zufallsakte</a></li>
+<li><a href="spurensuche.html">Spurensuche</a></li>
+<li><a href="#karte-zufallsakte" aria-current="page">Zufallsakte</a></li>
 <li><a href="./#jahresakte">Jahresakte</a></li>
 <li><a href="./#neuigkeiten">Neuigkeiten</a></li>
 <li><a href="./#faq">FAQ</a></li>
@@ -62,14 +63,17 @@
 </div>
 </header>
 <main id="inhalt">
-<section class="desk" aria-labelledby="title">
+<section class="on-paper desk" aria-labelledby="title">
 <div class="wrap">
 <header>
-<p class="kicker">Die drei ??? · Zufallsakte</p>
+<p class="kicker">Die drei ???</p>
 <h1 id="title">Was höre ich heute?</h1>
-<p>Ziehe eine von <span id="count">241</span> Folgen der Hauptreihe. Wenn du wenig Zeit hast, wähle eine kürzere Laufzeit.</p>
+<p>Die Fallkartei ist ein kostenloser Hörspiel-Tracker fürs iPhone. Hier im Browser ziehst du eine Folge, die zu deiner Hörzeit passt.</p>
+<a class="btn discover" href="./">Die Fallkartei entdecken <span aria-hidden="true">→</span></a>
 <img src="assets/blacky.svg" width="360" height="340" alt="">
 </header>
+<div class="tool-panel" id="karte-zufallsakte" role="region" aria-labelledby="titel-zufallsakte" tabindex="-1">
+<div class="demo-toolbar"><h2 id="titel-zufallsakte">Zufallsakte · <span id="count">241</span> Hauptfolgen</h2></div>
 <div class="board file draw-file">
 <svg class="tape" viewBox="0 0 360 228" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -109,7 +113,8 @@
 </div>
 </div>
 <script type="application/json" id="folgen">[[1,"Der Super-Papagei",52],[2,"Der Phantomsee",46],[3,"Der Karpatenhund",46],[4,"Die schwarze Katze",44],[5,"Der Fluch des Rubins",49],[6,"Der sprechende Totenkopf",46],[7,"Der unheimliche Drache",45],[8,"Der grüne Geist",53],[9,"Die rätselhaften Bilder",47],[10,"Die flüsternde Mumie",51],[11,"Das Gespensterschloß",48],[12,"Der seltsame Wecker",46],[13,"Der lachende Schatten",44],[14,"Das Bergmonster",43],[15,"Der rasende Löwe",40],[16,"Der Zauberspiegel",43],[17,"Die gefährliche Erbschaft",42],[18,"Die Geisterinsel",43],[19,"Der Teufelsberg",45],[20,"Die flammende Spur",47],[21,"Der tanzende Teufel",42],[22,"Der verschwundene Schatz",44],[23,"Das Aztekenschwert",43],[24,"Die silberne Spinne",42],[25,"Die singende Schlange",46],[26,"Die Silbermine",44],[27,"Der magische Kreis",52],[28,"Der Doppelgänger",48],[29,"Die Originalmusik",50],[30,"Das Riff der Haie",42],[31,"Das Narbengesicht",50],[32,"Der Ameisenmensch",44],[33,"Die bedrohte Ranch",44],[34,"Der rote Pirat",44],[35,"Der Höhlenmensch",54],[36,"Der Super-Wal",48],[37,"Der heimliche Hehler",55],[38,"Der unsichtbare Gegner",43],[39,"Die Perlenvögel",48],[40,"Der Automarder",47],[41,"Das Volk der Winde",54],[42,"Der weinende Sarg",48],[43,"Der höllische Werwolf",51],[44,"Der gestohlene Preis",50],[45,"Das Gold der Wikinger",47],[46,"Der schrullige Millionär",48],[47,"Der giftige Gockel",47],[48,"Die gefährlichen Fässer",48],[49,"Die Comic-Diebe",45],[50,"Der verschwundene Filmstar",57],[51,"Der riskante Ritt",55],[52,"Die Musikpiraten",54],[53,"Die Automafia",53],[54,"Gefahr im Verzug",51],[55,"Gekaufte Spieler",51],[56,"Angriff der Computer-Viren",49],[57,"Tatort Zirkus",43],[58,"Der verrückte Maler",45],[59,"Giftiges Wasser",44],[60,"Dopingmixer",47],[61,"Die Rache des Tigers",59],[62,"Spuk im Hotel",59],[63,"Fußball-Gangster",67],[64,"Geisterstadt",66],[65,"Diamantenschmuggel",60],[66,"Die Schattenmänner",59],[67,"Geheimnis der Särge",63],[68,"Schatz im Bergsee",60],[69,"Späte Rache",66],[70,"Schüsse aus dem Dunkel",63],[71,"Die verschwundene Seglerin",67],[72,"Dreckiger Deal",58],[73,"Poltergeist",67],[74,"Das brennende Schwert",74],[75,"Die Spur des Raben",56],[76,"Stimmen aus dem Nichts",70],[77,"Pistenteufel",59],[78,"Das leere Grab",57],[79,"Im Bann des Voodoo",77],[80,"Geheimakte UFO",59],[81,"Verdeckte Fouls",50],[82,"Die Karten des Bösen",70],[83,"Meuterei auf hoher See",59],[84,"Die Musik des Teufels",60],[85,"Feuerturm",59],[86,"Nacht in Angst",58],[87,"Wolfsgesicht",55],[88,"Vampir im Internet",75],[89,"Tödliche Spur",60],[90,"Der Feuerteufel",59],[91,"Labyrinth der Götter",60],[92,"Todesflug",59],[93,"Das Geisterschiff",60],[94,"Das schwarze Monster",54],[95,"Botschaft von Geisterhand",60],[96,"Der rote Rächer",53],[97,"Insektenstachel",68],[98,"Tal des Schreckens",63],[99,"Rufmord",76],[100,"Toteninsel",167],[101,"Das Hexenhandy",72],[102,"Doppelte Täuschung",59],[103,"Das Erbe des Meisterdiebs",64],[104,"Gift per E-Mail",69],[105,"Der Nebelberg",76],[106,"Der Mann ohne Kopf",71],[107,"Der Schatz der Mönche",64],[108,"Die sieben Tore",67],[109,"Gefährliches Quiz",67],[110,"Panik im Park",55],[111,"Die Höhle des Grauens",65],[112,"Schlucht der Dämonen",59],[113,"Das Auge des Drachen",60],[114,"Die Villa der Toten",69],[115,"Auf tödlichem Kurs",70],[116,"Codename: Cobra",62],[117,"Der finstere Rivale",61],[118,"Das düstere Vermächtnis",67],[119,"Der geheime Schlüssel",68],[120,"Der schwarze Skorpion",59],[121,"Spur ins Nichts",63],[122,"Der Geisterzug",58],[123,"Fußballfieber",61],[124,"Geister-Canyon",67],[125,"Feuermond",219],[126,"Schrecken aus dem Moor",67],[127,"Schwarze Madonna",73],[128,"Schatten über Hollywood",74],[129,"SMS aus dem Grab",79],[130,"Der Fluch des Drachen",69],[131,"Haus des Schreckens",71],[132,"Spuk im Netz",63],[133,"Fels der Dämonen",58],[134,"Der tote Mönch",67],[135,"Fluch des Piraten",71],[136,"Das versunkene Dorf",69],[137,"Pfad der Angst",78],[138,"Die geheime Treppe",66],[139,"Das Geheimnis der Diva",64],[140,"Stadt der Vampire",78],[141,"Die Fußball-Falle",59],[142,"Tödliches Eis",57],[143,"Die Poker-Hölle",60],[144,"Zwillinge der Finsternis",71],[145,"Die Rache der Samurai",62],[146,"Der Biss der Bestie",57],[147,"Grusel auf Campbell Castle",63],[148,"Die feurige Flut",67],[149,"Der namenlose Gegner",62],[150,"Geisterbucht",199],[151,"Schwarze Sonne",66],[152,"Skateboardfieber",56],[153,"Das Fußballphantom",54],[154,"Botschaft aus der Unterwelt",71],[155,"Der Meister des Todes",68],[156,"Im Netz des Drachen",72],[157,"Im Zeichen der Schlangen",74],[158,"Der Feuergeist",57],[159,"Nacht der Tiger",66],[160,"Geheimnisvolle Botschaften",64],[161,"Die blutenden Bilder",71],[162,"Der schreiende Nebel",73],[163,"Der verschollene Pilot",74],[164,"Fußball-Teufel",69],[165,"Im Schatten des Giganten",70],[166,"Die brennende Stadt",68],[167,"Das blaue Biest",72],[168,"GPS-Gangster",78],[169,"Die Spur des Spielers",82],[170,"Straße des Grauens",80],[171,"Das Phantom aus dem Meer",67],[172,"Der Eisenmann",73],[173,"Dämon der Rache",70],[174,"Das Tuch der Toten",63],[175,"Schattenwelt",187],[176,"Der gestohlene Sieg",68],[177,"Der Geist des Goldgräbers",69],[178,"Der gefiederte Schrecken",66],[179,"Die Rache des Untoten",72],[180,"Die flüsternden Puppen",78],[181,"Das Kabinett des Zauberers",74],[182,"Im Haus des Henkers",76],[183,"Der letzte Song",76],[184,"Der Hexengarten",69],[185,"Der Mann ohne Augen",61],[186,"Insel des Vergessens",73],[187,"Das silberne Amulett",67],[188,"Signale aus dem Jenseits",80],[189,"Der unsichtbare Passagier",65],[190,"Die Kammer der Rätsel",64],[191,"Verbrechen im Nichts",71],[192,"Im Bann des Drachen",68],[193,"Schrecken aus der Tiefe",70],[194,"Die Zeitreisende",77],[195,"Im Reich der Ungeheuer",75],[196,"Geheimnis des Bauchredners",79],[197,"Im Auge des Sturms",70],[198,"Die Legende der Gaukler",69],[199,"Der grüne Kobold",75],[200,"Feuriges Auge",295],[201,"Höhenangst",78],[202,"Das weiße Grab",76],[203,"Tauchgang ins Ungewisse",77],[204,"Der dunkle Wächter",69],[205,"Das rätselhafte Erbe",71],[206,"Der Mottenmann",63],[207,"Die falschen Detektive",62],[208,"Kelch des Schicksals",71],[209,"Kreaturen der Nacht",60],[210,"Die schweigende Grotte",60],[211,"Der Jadekönig",72],[212,"Der weiße Leopard",73],[213,"Der Fluch der Medusa",73],[214,"Der Geisterbunker",66],[215,"Die verlorene Zeit",66],[216,"Die Schwingen des Unheils",65],[217,"Der Kristallschädel",75],[218,"Im Netz der Lügen",73],[219,"Die Teufelsklippe",70],[220,"Im Wald der Gefahren",74],[221,"Manuskript des Satans",66],[222,"Die Gesetzlosen",77],[223,"Der Knochenmann",80],[224,"Die Yacht des Verrats",73],[225,"Der Puppenmacher",178],[226,"Spur der Toten",83],[227,"Melodie der Rache",65],[228,"Der Ruf der Krähen",79],[229,"Drehbuch der Täuschung",79],[230,"Der Tag der Toten",70],[231,"Der Dreiäugige Schakal",76],[232,"Die Stadt aus Gold",75],[233,"Die Nacht der Gewitter",69],[234,"Der lebende Tresor",81],[235,"Das Fantasmofon",82],[236,"Im Bann des Barrakudas",79],[237,"Der rote Büffel",79],[238,"Falsche Schuld",79],[239,"Das Geheimnis der sieben Palmen",79],[240,"Die schwarze Rose",69],[241,"Meister des Lichts",79]]</script>
-<a class="secondary" href="spurensuche.html">Eine bestimmte Folge im Kopf? Zur Spurensuche <span aria-hidden="true">→</span></a>
+<a class="secondary" href="spurensuche.html">Zur Spurensuche <span aria-hidden="true">→</span></a>
+</div>
 </div>
 </section>
 <section class="on-paper" aria-labelledby="app-title">
